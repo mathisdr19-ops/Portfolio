@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!--
+  Portfolio BTS SIO — Mathis Rihet
+  Structure du dossier à ouvrir dans VS Code :
+    index.html   (cette page)
+    style.css    (couleurs et mise en page)
+    script.js    (tableau de synthèse et réalisations)
+    documents/CV-Mathis-Rihet.pdf
+    documents/Lettre-de-motivation-Mathis-Rihet.pdf
+    documents/sources/cv.html et lettre.html  (pour modifier puis réimprimer les PDF)
+-->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Mathis Rihet</title>
+<meta name="claude:search" content="Portfolio d'étudiant en première année de BTS SIO avec CV intégré, liens PDF vers le CV et la lettre de motivation, tableau de synthèse des réalisations et veille technologique. On y parcourt une grille colorée réalisations × compétences C1 à C6, on filtre les réalisations issues de stages, on lit le CV sur une feuille blanche. Fond blanc et bandes lavande claire, cases colorées du bleu au rouge, typographie Red Hat. Site vitrine étudiant, portfolio E5, CV en ligne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav class="nav" aria-label="Navigation principale">
+  <div class="wrap navin">
+    <a class="brand" href="#top">Mathis Rihet</a>
+    <div class="links scroll">
+      <a href="#synthese">Synthèse</a><a href="#cv">CV</a><a href="#realisations">Réalisations</a><a href="#veille">Veille</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== EN-TÊTE ========== -->
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Mathis Rihet</h1>
+        <p class="role">Étudiant en 1re année de BTS SIO au lycée Saint-Rémi d'Amiens.</p>
+        <p class="bio">Après un bac pro CIEL et quatre stages en informatique, je poursuis en BTS SIO. Je développe en HTML, CSS et JavaScript, et j'envisage l'option SLAM, consacrée au développement d'applications.</p>
+        <div class="cta">
+          <a class="btn" href="CV-Mathis-Rihet.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M12 11v6M9 14l3 3 3-3"/></svg>
+            Mon CV en PDF</a>
+          <a class="btn ghost" href="Lettre-de-motivation-Mathis-Rihet.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            Lettre de motivation</a>
+          <a class="btn ghost" href="#realisations">Mes réalisations</a>
+        </div>
+      </div>
+      <div>
+        <dl class="facts">
+          <div><dt>Formation</dt><dd>BTS SIO, 1re année, 2026 – 2028</dd></div>
+          <div><dt>Option</dt><dd>SLAM envisagée, choix à venir</dd></div>
+          <div><dt>Stages</dt><dd>4 stages IT, de 2024 à 2026</dd></div>
+          <div><dt>Épreuve</dt><dd>E5, session 2028</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- Tableau de synthèse : rempli automatiquement par script.js -->
+    <section class="synth" id="synthese" aria-labelledby="sy">
+      <div>
+        <div class="sh"><h2 id="sy">Tableau de synthèse</h2><p id="cov"></p></div>
+        <div id="mx" class="anim" role="group" aria-label="Réalisations et compétences mobilisées"></div>
+      </div>
+      <div>
+        <p class="hint">Bloc 1 : support et mise à disposition de services informatiques. Clique une compétence pour filtrer les réalisations, ou une réalisation pour l'ouvrir.</p>
+        <ol id="lg"></ol>
+        <p class="note">Ces réalisations viennent de mes stages de bac pro. Celles du BTS s'ajouteront au fil de la formation.</p>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main>
+<!-- ========== CV ========== -->
+<section class="band" id="cv" aria-labelledby="cvt">
+  <div class="wrap cvgrid">
+    <div class="cvside">
+      <h2 id="cvt">Mon CV</h2>
+      <p>Une page, l'essentiel : formation, stages et compétences. Mes documents de candidature sont aussi disponibles en PDF.</p>
+      <div class="dl">
+        <a class="btn" href="CV-Mathis-Rihet.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M12 11v6M9 14l3 3 3-3"/></svg>
+          CV en PDF</a>
+        <a class="btn ghost" href="Lettre-de-motivation-Mathis-Rihet.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          Lettre de motivation en PDF</a>
+      </div>
+    </div>
+
+    <!-- Feuille du CV (même contenu que le PDF) -->
+    <article class="sheet">
+      <header>
+        <div class="nm">Mathis Rihet</div>
+        <p class="tt">Étudiant en 1re année de BTS SIO, option SLAM envisagée</p>
+        <ul class="ci"><li>06 02 47 49 42</li><li>mathis.dr@icloud.com</li><li>Lycée Saint-Rémi, Amiens (80)</li></ul>
+      </header>
+      <div class="sgrid">
+        <div>
+          <section>
+            <h3>Compétences</h3>
+            <dl class="sk">
+              <dt>Développement web</dt><dd>HTML, CSS, JavaScript</dd>
+              <dt>Réseau</dt><dd>Configuration de switchs, bases en Cisco Packet Tracer</dd>
+              <dt>Support</dt><dd>Préparation de postes de travail, assistance aux utilisateurs et traitement de tickets</dd>
+            </dl>
+          </section>
+          <section>
+            <h3>Langues</h3>
+            <dl class="sk">
+              <dt>Anglais</dt><dd>Maîtrise</dd>
+              <dt>Espagnol</dt><dd>Maîtrise</dd>
+            </dl>
+          </section>
+        </div>
+        <div>
+          <section>
+            <h3>Profil</h3>
+            <p>Étudiant en 1re année de BTS SIO, je m'oriente vers l'option SLAM pour développer des applications. Mes quatre stages en entreprise m'ont mis au contact du terrain : préparer des postes, aider les utilisateurs et configurer du matériel réseau.</p>
+          </section>
+          <section>
+            <h3>Formation</h3>
+            <div class="ent"><time>2026 – 2028</time><div><b>BTS SIO, Services informatiques aux organisations, 1re année</b><span>Lycée Saint-Rémi, Amiens · option SLAM envisagée</span></div></div>
+            <div class="ent"><time>2024 – 2026</time><div><b>Bac pro CIEL, mention assez bien</b><span>Cybersécurité, informatique et réseaux, électronique</span></div></div>
+          </section>
+          <section>
+            <h3>Stages</h3>
+            <div class="ent"><time>2024 – 2026</time><div><b>Stagiaire IT, 3 stages · Unither Pharmaceuticals</b><span>Laboratoire pharmaceutique, Espace industriel nord, Amiens</span>
+              <span>Février – mars 2026 · septembre – octobre 2025 · octobre – novembre 2024</span></div></div>
+            <div class="ent"><time>avril 2025</time><div><b>Stagiaire IT · Idéation Informatique</b><span>Prestataire informatique, Villers-Bretonneux</span></div></div>
+            <p class="msub">Missions réalisées au cours de ces stages :</p>
+            <ul class="plain"><li>Préparation des PC destinés aux employés</li><li>Aide aux utilisateurs sur leurs tickets et leurs problèmes informatiques</li><li>Configuration de switchs</li><li>Apprentissage du code en HTML et CSS</li></ul>
+          </section>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ========== RÉALISATIONS (cartes remplies par script.js) ========== -->
+<section class="band" id="realisations" aria-labelledby="rt">
+  <div class="wrap">
+    <div class="rh">
+      <div><h2 id="rt">Réalisations professionnelles</h2><p id="rcount"></p></div>
+      <div class="flt" role="group" aria-label="Filtrer les réalisations">
+        <button data-t="all" aria-pressed="true">Toutes</button>
+        <button data-t="Stage" aria-pressed="false">En stage</button>
+        <button data-t="Formation" aria-pressed="false">En formation</button>
+        <button id="fc" data-clear aria-label="Retirer le filtre de compétence"></button>
+      </div>
+    </div>
+    <div id="cards"></div>
+  </div>
+</section>
+
+<!-- ========== VEILLE TECHNOLOGIQUE ========== -->
+<section class="band" id="veille" aria-labelledby="vt">
+  <div class="wrap vg">
+    <div>
+      <h2 id="vt">Veille technologique</h2>
+      <h3>Les passkeys, vers la fin des mots de passe ?</h3>
+      <p>Les mots de passe restent la porte d'entrée favorite de l'hameçonnage. Les passkeys, fondées sur les standards FIDO2 et WebAuthn, permettent de se connecter sans aucun secret à retenir. Pour un développeur, WebAuthn est l'interface qui permet d'ajouter ce mode de connexion à un site.</p>
+      <h4>Ce que j'en retiens</h4>
+      <ul class="keep">
+        <li>Résistantes à l'hameçonnage : une passkey est liée au nom de domaine du site et ne fonctionne pas sur une copie frauduleuse.</li>
+        <li>Déjà proposées par Google, Apple et Microsoft, et synchronisées par leurs gestionnaires de mots de passe.</li>
+        <li>Limites à suivre : passer d'un écosystème à l'autre, et récupérer son compte après la perte de l'appareil.</li>
+      </ul>
+      <h4>Mes outils</h4>
+      <ul class="tools"><li>Feedly (flux RSS)</li><li>Alertes Google</li><li>Bulletins du CERT-FR</li><li>LinkedIn</li></ul>
+      <h4>Sources suivies</h4>
+      <ul class="src">
+        <li><a href="https://www.cert.ssi.gouv.fr/" target="_blank" rel="noopener">CERT-FR</a></li>
+        <li><a href="https://cyber.gouv.fr/" target="_blank" rel="noopener">ANSSI</a></li>
+        <li><a href="https://fidoalliance.org/passkeys/" target="_blank" rel="noopener">FIDO Alliance</a></li>
+        <li><a href="https://www.lemondeinformatique.fr/" target="_blank" rel="noopener">Le Monde Informatique</a></li>
+      </ul>
+      <p class="note">Sujet d'exemple : remplace-le par ta propre veille quand tu l'auras choisie.</p>
+    </div>
+    <div class="flow" aria-label="Comment fonctionne une connexion par passkey">
+      <div class="step" style="--c:var(--c1)">
+        <i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></i>
+        <div><b>Le site envoie un défi</b><span>Une valeur aléatoire, différente à chaque connexion.</span></div>
+      </div>
+      <div class="step" style="--c:var(--c3)">
+        <i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 9a2 2 0 0 0-2 2v2M14 11v3a2 2 0 0 1-2 2"/></svg></i>
+        <div><b>L'appareil le signe</b><span>Avec la clé privée, débloquée par empreinte, visage ou code PIN. Cette clé ne quitte jamais l'appareil.</span></div>
+      </div>
+      <div class="step" style="--c:var(--c5)">
+        <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></i>
+        <div><b>Le site vérifie</b><span>Avec la clé publique enregistrée à l'inscription. Côté serveur, il n'y a plus de mot de passe à voler.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="band" id="contact" aria-labelledby="ct">
+  <div class="wrap cg">
+    <div>
+      <h2 id="ct">Me contacter</h2>
+      <p>Une proposition de stage, une question sur mon parcours ou mes réalisations ? Écrivez-moi ou appelez-moi.</p>
+    </div>
+    <div>
+      <div class="crow"><span>E-mail</span><a href="mailto:mathis.dr@icloud.com" id="mail">mathis.dr@icloud.com</a><button id="copy" type="button">Copier</button></div>
+      <div class="crow"><span>Téléphone</span><a href="tel:+33602474942">06 02 47 49 42</a></div>
+      <div class="crow"><span>Formation</span><b>Lycée Saint-Rémi, Amiens</b></div>
+      <!-- Ajoute ici tes profils, par exemple :
+      <div class="crow"><span>LinkedIn</span><a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener">Mon profil LinkedIn</a></div>
+      <div class="crow"><span>GitHub</span><a href="https://github.com/ton-pseudo" target="_blank" rel="noopener">Mes dépôts GitHub</a></div>
+      -->
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">Mathis Rihet · Portfolio BTS SIO · Lycée Saint-Rémi, Amiens · 2026</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
